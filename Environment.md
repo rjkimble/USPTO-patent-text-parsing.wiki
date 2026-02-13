@@ -7,9 +7,7 @@ We will call this virtual environment pt_demo and create it using Python 3.11. T
 ```
 % conda create --name pt_demo python=3.11
 ```
-
 ## Activate the virtual environment:
-
 ```
 % conda activate pt_demo
 ```
