@@ -11,5 +11,17 @@ We will call this virtual environment pt_demo and create it using Python 3.11. T
 ```
 % conda activate pt_demo
 ```
-
+## Install some necessary packages:
+```
+% conda install beautifulsoup4 nltk
+```
+## Download nltk resources:
+```
+% python
+Python 3.11.14 (main, Oct 21 2025, 18:27:30) [Clang 20.1.8 ] on darwin
+Type "help", "copyright", "credits" or "license" for more information.
+>>> nltk.download('popular')
+>>> nltk.download('punkt_tab')
+>>> exit()
+```
 
